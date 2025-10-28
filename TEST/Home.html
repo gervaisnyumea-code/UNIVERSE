@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Celestial Explorer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            font-size: 24px;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-6 py-3 shrink-0">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined !text-3xl">public</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Celestial Explorer</h2>
+</div>
+<div class="flex flex-1 justify-center px-8">
+<div class="w-full max-w-lg relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-4 text-white/40">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input w-full rounded-lg border-none bg-white/5 py-2.5 pl-11 pr-4 text-sm text-white/80 placeholder:text-white/40 focus:border-primary focus:ring-1 focus:ring-primary" placeholder="Search for stars, planets, galaxies..." type="search"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-white/5 text-white/60 transition-colors hover:bg-white/10 hover:text-white">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image with an abstract gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFKndL1v93UN623ILlYA4X9-z3fTs9lV2Eq3dlxXpbACToUbKfARzdrjorNeqHYieQUqQ_WBGT2dvh_yFQY2Vqqy8stKBY09E1DHl6O0ZBgqg5OfWqvpLnDz0iRAoXaqRLmTxHjetUkkzLKz_ENqDxx026ZxGzSrE5Hv0DzEh75gPkPE4YrQCifJPukGq2eFTlm4o6yjPZVXNM2W1chg16k4RIBjy9WwIDy7cCPmTkLuYmk9hM_HfYGIXgU7XnlZgzVQLDyAUHYnY");'></div>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<aside class="flex h-full w-72 shrink-0 flex-col border-r border-white/10 bg-background-dark/50">
+<div class="flex flex-col p-4 overflow-y-auto pt-6">
+<details class="flex flex-col border-t border-t-white/10 py-2 group" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary fill">public</span>
+<p class="text-white text-sm font-medium leading-normal">Galaxies</p>
+</div>
+<span class="material-symbols-outlined text-white/60 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pl-9 pt-2 flex flex-col gap-2">
+<a class="text-white hover:text-white text-sm" href="#">Andromeda</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">Triangulum</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">Whirlpool</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">Sombrero</a>
+</div>
+</details>
+<details class="flex flex-col border-t border-t-white/10 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">flare</span>
+<p class="text-white text-sm font-medium leading-normal">Stars</p>
+</div>
+<span class="material-symbols-outlined text-white/60 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pl-9 pt-2 flex flex-col gap-2">
+<a class="text-white/60 hover:text-white text-sm" href="#">Sirius</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">Betelgeuse</a>
+</div>
+</details>
+<details class="flex flex-col border-t border-t-white/10 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">rocket_launch</span>
+<p class="text-white text-sm font-medium leading-normal">Planets</p>
+</div>
+<span class="material-symbols-outlined text-white/60 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pl-9 pt-2 flex flex-col gap-2">
+<a class="text-white/60 hover:text-white text-sm" href="#">Kepler-186f</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">TRAPPIST-1e</a>
+</div>
+</details>
+<details class="flex flex-col border-t border-t-white/10 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">cloud</span>
+<p class="text-white text-sm font-medium leading-normal">Nebulae</p>
+</div>
+<span class="material-symbols-outlined text-white/60 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pl-9 pt-2 flex flex-col gap-2">
+<a class="text-white/60 hover:text-white text-sm" href="#">Orion Nebula</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">Eagle Nebula</a>
+</div>
+</details>
+<details class="flex flex-col border-t border-b border-white/10 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2 list-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">scatter_plot</span>
+<p class="text-white text-sm font-medium leading-normal">Constellations</p>
+</div>
+<span class="material-symbols-outlined text-white/60 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pl-9 pt-2 flex flex-col gap-2">
+<a class="text-white/60 hover:text-white text-sm" href="#">Ursa Major</a>
+</div>
+</details>
+</div>
+</aside>
+<main class="flex-1 relative bg-black">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A vibrant starfield with nebulae and galaxies, representing the interactive 3D view." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiOje8xBI-2uKW7uTowOgfZ8MaQnJMajvLwXUO_4st_YHn-sv1gx0M2Ex6FAgqC2whsAdJzPLYXifunrKJR0_0qIHVdkjRLwXRyjYOiUHzSbSnwnKjqSutWa5Fw10h1nGdZmHpkBYOq4BX8d-ReyGwsUNteclaOJQ9Dz7Wzr0TcnYYJSZoA8BdP5tiP19UgfF7MMK-Yi1vjcSYxuPHeaR5Z5beldfFqjCmyytvjOX9NP3l98_nu43fUlqaNDgfOhlOnKQ-efjOaGI');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent"></div>
+</main>
+<aside class="flex h-full w-96 shrink-0 flex-col border-l border-white/10 bg-background-dark/50">
+<div class="flex flex-col overflow-y-auto">
+<div class="relative">
+<div class="aspect-[16/9] w-full bg-cover bg-center" data-alt="High-resolution image of the Andromeda Galaxy." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQU-tkWDMMhW6g8iXgDGNVqGI0VS77BE0C4UNgu4CEhZTm27As-r_OF-ZQHv3_O19-S60Y1b9Vhgwhqz59p7bceYRs_drjb1QNx_3G9FIKeBeck0T3Og_6hWA5rLsHTfuc-cg1R1EqxZpVnx69oHzfltWwxtP107CFydWNuwyyNziuFjs56Gi64qlTTpLwzzXjSbH16WHqEocAgulH-evEdSdGyNW3fkiRLyaKxs4DyIW-NJtF59Ros9Xed0jVy5dGxeVbUb2wVTI');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/50 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<div class="flex justify-between items-end gap-3">
+<div class="flex flex-col gap-1">
+<p class="text-white/60 text-sm font-normal leading-normal">Barred Spiral Galaxy</p>
+<p class="text-white text-4xl font-black leading-tight tracking-[-0.033em] text-primary" style="filter: drop-shadow(0 0 10px var(--tw-color-primary));">Andromeda</p>
+</div>
+</div>
+</div>
+<button class="absolute top-4 right-4 flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-black/30 text-white/60 backdrop-blur-sm hover:text-primary hover:bg-black/50 transition-colors">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+</div>
+<div class="px-4 border-b border-white/10">
+<nav class="flex gap-6 -mb-px">
+<a class="py-3 text-sm font-medium text-white border-b-2 border-primary" href="#">Overview</a>
+<a class="py-3 text-sm font-medium text-white/60 border-b-2 border-transparent hover:text-white hover:border-white/30 transition-colors" href="#">Data</a>
+<a class="py-3 text-sm font-medium text-white/60 border-b-2 border-transparent hover:text-white hover:border-white/30 transition-colors" href="#">Gallery</a>
+</nav>
+</div>
+<div class="p-4 flex flex-col gap-6">
+<p class="text-white/80 text-sm font-normal leading-relaxed">
+                            The Andromeda Galaxy, also known as Messier 31, M31, or NGC 224, is a barred spiral galaxy and is the nearest major galaxy to the Milky Way. It is the largest galaxy of the Local Group, which also contains the Milky Way, the Triangulum Galaxy, and about 50 other smaller galaxies.
+                        </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1 rounded-lg bg-white/5 p-3">
+<p class="text-xs text-white/50">Discovery Date</p>
+<p class="text-sm font-medium text-white">964 AD</p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg bg-white/5 p-3">
+<p class="text-xs text-white/50">Distance</p>
+<p class="text-sm font-medium text-white">2.537 million ly</p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg bg-white/5 p-3">
+<p class="text-xs text-white/50">Mass</p>
+<p class="text-sm font-medium text-white">1.5 trillion M☉</p>
+</div>
+<div class="flex flex-col gap-1 rounded-lg bg-white/5 p-3">
+<p class="text-xs text-white/50">Radius</p>
+<p class="text-sm font-medium text-white">110,000 ly</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</body></html>
