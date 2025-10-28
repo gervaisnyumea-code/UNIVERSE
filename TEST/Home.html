@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html class="dark" lang="en"><head>
+<html class="dark" lang="fr">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Explorateur céleste interactif — galaxies, étoiles, planètes et nébuleuses." />
 <title>Celestial Explorer</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;display=swap" rel="stylesheet"/>
 <script>
         tailwind.config = {
             darkMode: "class",
@@ -56,17 +58,17 @@
 </div>
 <div class="flex flex-1 justify-center px-8">
 <div class="w-full max-w-lg relative">
-<div class="absolute inset-y-0 left-0 flex items-center pl-4 text-white/40">
+<div class="absolute inset-y-0 left-0 flex items-center pl-4 text-white/40" aria-hidden="true">
 <span class="material-symbols-outlined">search</span>
 </div>
-<input class="form-input w-full rounded-lg border-none bg-white/5 py-2.5 pl-11 pr-4 text-sm text-white/80 placeholder:text-white/40 focus:border-primary focus:ring-1 focus:ring-primary" placeholder="Search for stars, planets, galaxies..." type="search"/>
+<input aria-label="Rechercher des étoiles, planètes, galaxies" class="form-input w-full rounded-lg border-none bg-white/5 py-2.5 pl-11 pr-4 text-sm text-white/80 placeholder:text-white/40 focus:border-primary focus:ring-1 focus:ring-primary" placeholder="Rechercher des étoiles, planètes, galaxies..." type="search"/>
 </div>
 </div>
 <div class="flex items-center gap-4">
-<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-white/5 text-white/60 transition-colors hover:bg-white/10 hover:text-white">
+<button aria-label="Paramètres" title="Paramètres" class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-white/5 text-white/60 transition-colors hover:bg-white/10 hover:text-white">
 <span class="material-symbols-outlined">settings</span>
 </button>
-<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image with an abstract gradient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFKndL1v93UN623ILlYA4X9-z3fTs9lV2Eq3dlxXpbACToUbKfARzdrjorNeqHYieQUqQ_WBGT2dvh_yFQY2Vqqy8stKBY09E1DHl6O0ZBgqg5OfWqvpLnDz0iRAoXaqRLmTxHjetUkkzLKz_ENqDxx026ZxGzSrE5Hv0DzEh75gPkPE4YrQCifJPukGq2eFTlm4o6yjPZVXNM2W1chg16k4RIBjy9WwIDy7cCPmTkLuYmk9hM_HfYGIXgU7XnlZgzVQLDyAUHYnY");'></div>
+<div role="img" aria-label="Avatar utilisateur (dégradé abstrait)" title="Avatar utilisateur" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFKndL1v93UN623ILlYA4X9-z3fTs9lV2Eq3dlxXpbACToUbKfARzdrjorNeqHYieQUqQ_WBGT2dvh_yFQY2Vqqy8stKBY09E1DHl6O0ZBgqg5OfWqvpLnDz0iRAoXaqRLmTxHjetUkkzLKz_ENqDxx026ZxGzSrE5Hv0DzEh75gPkPE4YrQCifJPukGq2eFTlm4o6yjPZVXNM2W1chg16k4RIBjy9WwIDy7cCPmTkLuYmk9hM_HfYGIXgU7XnlZgzVQLDyAUHYnY");'></div>
 </div>
 </header>
 <div class="flex flex-1 overflow-hidden">
@@ -141,14 +143,14 @@
 </div>
 </aside>
 <main class="flex-1 relative bg-black">
-<div class="absolute inset-0 bg-cover bg-center" data-alt="A vibrant starfield with nebulae and galaxies, representing the interactive 3D view." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiOje8xBI-2uKW7uTowOgfZ8MaQnJMajvLwXUO_4st_YHn-sv1gx0M2Ex6FAgqC2whsAdJzPLYXifunrKJR0_0qIHVdkjRLwXRyjYOiUHzSbSnwnKjqSutWa5Fw10h1nGdZmHpkBYOq4BX8d-ReyGwsUNteclaOJQ9Dz7Wzr0TcnYYJSZoA8BdP5tiP19UgfF7MMK-Yi1vjcSYxuPHeaR5Z5beldfFqjCmyytvjOX9NP3l98_nu43fUlqaNDgfOhlOnKQ-efjOaGI');">
+<div class="absolute inset-0 bg-cover bg-center" aria-hidden="true" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiOje8xBI-2uKW7uTowOgfZ8MaQnJMajvLwXUO_4st_YHn-sv1gx0M2Ex6FAgqC2whsAdJzPLYXifunrKJR0_0qIHVdkjRLwXRyjYOiUHzSbSnwnKjqSutWa5Fw10h1nGdZmHpkBYOq4BX8d-ReyGwsUNteclaOJQ9Dz7Wzr0TcnYYJSZoA8BdP5tiP19UgfF7MMK-Yi1vjcSYxuPHeaR5Z5beldfFqjCmyytvjOX9NP3l98_nu43fUlqaNDgfOhlOnKQ-efjOaGI');">
 </div>
 <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent"></div>
 </main>
 <aside class="flex h-full w-96 shrink-0 flex-col border-l border-white/10 bg-background-dark/50">
 <div class="flex flex-col overflow-y-auto">
 <div class="relative">
-<div class="aspect-[16/9] w-full bg-cover bg-center" data-alt="High-resolution image of the Andromeda Galaxy." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQU-tkWDMMhW6g8iXgDGNVqGI0VS77BE0C4UNgu4CEhZTm27As-r_OF-ZQHv3_O19-S60Y1b9Vhgwhqz59p7bceYRs_drjb1QNx_3G9FIKeBeck0T3Og_6hWA5rLsHTfuc-cg1R1EqxZpVnx69oHzfltWwxtP107CFydWNuwyyNziuFjs56Gi64qlTTpLwzzXjSbH16WHqEocAgulH-evEdSdGyNW3fkiRLyaKxs4DyIW-NJtF59Ros9Xed0jVy5dGxeVbUb2wVTI');"></div>
+<div class="aspect-[16/9] w-full bg-cover bg-center" role="img" aria-label="Image haute résolution de la galaxie d'Andromède" title="Galaxie d'Andromède" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQU-tkWDMMhW6g8iXgDGNVqGI0VS77BE0C4UNgu4CEhZTm27As-r_OF-ZQHv3_O19-S60Y1b9Vhgwhqz59p7bceYRs_drjb1QNx_3G9FIKeBeck0T3Og_6hWA5rLsHTfuc-cg1R1EqxZpVnx69oHzfltWwxtP107CFydWNuwyyNziuFjs56Gi64qlTTpLwzzXjSbH16WHqEocAgulH-evEdSdGyNW3fkiRLyaKxs4DyIW-NJtF59Ros9Xed0jVy5dGxeVbUb2wVTI');"></div>
 <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/50 to-transparent"></div>
 <div class="absolute bottom-0 left-0 p-4">
 <div class="flex justify-between items-end gap-3">
